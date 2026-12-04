@@ -1,9 +1,9 @@
 # Privacy Policy
 
-**Hero of Rome: Gladiator Survival**
+**Hero of Rome: Gladiator Arena**
 Last updated: December 3, 2026
 
-This policy explains what information Hero of Rome: Gladiator Survival (the "Game") collects, how it is used, and the choices you have. The Game is made by Jack Perry ("we", "us"). If you have questions, contact us at **hero.of.rome.gladiator@gmail.com**.
+This policy explains what information Hero of Rome: Gladiator Arena (the "Game") collects, how it is used, and the choices you have. The Game is made by Jack Perry ("we", "us"). If you have questions, contact us at **hero.of.rome.gladiator@gmail.com**.
 
 ## 1. Information we collect
 
